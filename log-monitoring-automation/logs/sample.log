@@ -1,0 +1,5 @@
+Jan 10 12:00:01 server sshd[1234]: Failed password for invalid user admin
+Jan 10 12:00:03 server sshd[1234]: Failed password for user root
+Jan 10 12:00:05 server sudo: bob : authentication failure
+Jan 10 12:00:08 server useradd[2000]: new user added: test
+Jan 10 12:01:00 server sshd[5678]: Failed password for user test

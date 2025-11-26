@@ -1,0 +1,5 @@
+{
+    "log_path": "logs/sample.log",
+    "failed_login_pattern": "Failed password",
+    "alert_threshold": 5
+}
